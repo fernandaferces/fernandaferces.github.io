@@ -87,18 +87,16 @@ nav .btn{min-height:44px;padding:0 22px;font-size:13px;background:var(--ink);col
 .work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
 .work-head p{max-width:44ch;opacity:.75;margin:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:460px;padding:28px;border-radius:14px;text-decoration:none;overflow:hidden;transition:transform .35s}
-.card:hover{transform:translateY(-6px) rotate(-.4deg)}
+.card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--white);color:var(--ink);text-decoration:none;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}
 .card .k{font-size:13px;letter-spacing:.04em;opacity:.8}
-.card-mid{display:flex;flex-direction:column;gap:20px}
-.card-logo{display:block;max-width:78%;height:auto;align-self:flex-start}
-.card-logo.wide{max-width:100%;border-radius:10px}
-.card-logo.tall{max-width:none;height:110px;width:auto}
-.card h3{font-weight:900;text-transform:uppercase;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.015em;line-height:1}
+.card-stage{display:flex;align-items:center;justify-content:center;height:210px;background:var(--beige);padding:24px}
+.card-logo{display:block;max-width:86%;max-height:96px;width:auto;height:auto}
+.card-logo.tall{max-height:150px}
+.card-body{display:flex;flex-direction:column;gap:10px;padding:24px 26px 26px;flex:1}
+.card-body .go{margin-top:auto;padding-top:14px}
+.card h3{font-weight:900;text-transform:uppercase;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.01em;line-height:1.05;margin-bottom:6px}
 .card .go{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding-top:14px;font-size:15px;opacity:.9}
-.c1{background:var(--white);color:var(--ink)}
-.c2{background:var(--beige);color:var(--ink)}
-.c3{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.45)}
 
 /* Casos */
 .case-top{display:flex;justify-content:space-between;gap:16px;font-size:clamp(16px,1.5vw,19px);font-weight:600;letter-spacing:-.01em;margin-bottom:16px;flex-wrap:wrap}
@@ -306,9 +304,9 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <p>La gestión de una marca personal, el lanzamiento de una marca y tres años de comunicación en el tercer sector.</p>
     </div>
     <div class="cards">
-      <a class="card c3 reveal" href="#ian"><span class="k">Social media · Meta Ads · Informes</span><div class="card-mid"><h3>Ian Raffernau</h3><img class="card-logo" src="img/logo-ian.png" alt="Logo de Ian Raffernau, asesor inmobiliario" width="600" height="119"></div><span class="go">Ver proyecto <span>→</span></span></a>
-      <a class="card c2 reveal" href="#aura"><span class="k">Estrategia · Branding · Contenido</span><div class="card-mid"><h3>Aura-SPF</h3><img class="card-logo wide" src="img/logo-aura-card.jpg" alt="Logo de Aura-SPF" width="1600" height="503"></div><span class="go">Ver proyecto <span>→</span></span></a>
-      <a class="card c1 reveal" href="#paz"><span class="k">Comunicación · Campañas · Podcasts</span><div class="card-mid"><h3>Paz y Desarrollo</h3><img class="card-logo tall" src="img/logo-pyd.png" alt="Logo de Paz y Desarrollo" width="500" height="404"></div><span class="go">Ver proyecto <span>→</span></span></a>
+      <a class="card reveal" href="#ian"><div class="card-stage"><img class="card-logo" src="img/mono-ian.png" alt="Logo de Ian Raffernau, asesor inmobiliario"></div><div class="card-body"><span class="k">Social media · Meta Ads · Informes</span><h3>Ian Raffernau</h3><span class="go">Ver proyecto <span>→</span></span></div></a>
+      <a class="card reveal" href="#aura"><div class="card-stage"><img class="card-logo" src="img/logo-aura-trans.png" alt="Logo de Aura-SPF"></div><div class="card-body"><span class="k">Estrategia · Branding · Contenido</span><h3>Aura-SPF</h3><span class="go">Ver proyecto <span>→</span></span></div></a>
+      <a class="card reveal" href="#paz"><div class="card-stage"><img class="card-logo tall" src="img/logo-pyd-trans.png" alt="Logo de Paz y Desarrollo"></div><div class="card-body"><span class="k">Comunicación · Campañas · Podcasts</span><h3>Paz y Desarrollo</h3><span class="go">Ver proyecto <span>→</span></span></div></a>
     </div>
   </div>
 </section>
