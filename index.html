@@ -214,6 +214,7 @@ nav .btn{min-height:44px;padding:0 22px;font-size:13px;background:var(--ink);col
 .did{margin:0;padding-left:18px;font-size:16px}.did li{margin-bottom:6px}
 .did2{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .did2 li{margin:0;background:var(--white);border-radius:14px;padding:12px 16px;font-size:15px}
+.did2.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .did2 li b{display:block;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
 .proj-stats{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
 .proj-stats div{background:var(--gray);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
@@ -250,7 +251,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
 @media(max-width:900px){.skills-in{grid-template-columns:minmax(0,1fr)}.how-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes,.ig-posts{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.did2{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
+@media(max-width:600px){.did2,.did2.three{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
 </style>
 </head>
 <body>
@@ -600,14 +601,14 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <div class="proj-body solo">
         <div>
           <h4>De qué trataba</h4>
-          <p>Proyecto de educación para la transformación social que forma a jóvenes de Valencia y Alboraya en voluntariado de cooperación internacional, con el artivismo como herramienta para actuar en lo local. Incluye un curso online gratuito de cuatro módulos. Financiado por la Generalitat Valenciana.</p>
-          <h4>Mi papel en comunicación</h4>
-          <p>Me encargué del montaje del curso online y de la creación de contenidos audiovisuales para el módulo 1.</p>
+          <p>Formación de jóvenes de Valencia y Alboraya en voluntariado de cooperación internacional, con el artivismo como herramienta para actuar en lo local.</p>
+          <h4>Mi papel</h4>
+          <p>Corresponsable del proyecto. En comunicación, me encargué del curso online y de los contenidos audiovisuales del módulo 1.</p>
           <h4>Qué hice</h4>
-          <ul class="did">
-            <li>Monté los módulos del curso en la plataforma Moodle.</li>
-            <li>Escribí los guiones de los vídeos del módulo 1, «Introducción al voluntariado en cooperación internacional desde un enfoque de derechos humanos».</li>
-            <li>Presenté y edité el vídeo del tema 2, «El voluntariado juvenil en la cooperación internacional».</li>
+          <ul class="did did2 three">
+            <li><b>Curso online</b>Montaje de los módulos en la plataforma Moodle.</li>
+            <li><b>Guion</b>Guiones de los vídeos del módulo 1, sobre voluntariado en cooperación internacional.</li>
+            <li><b>Vídeo</b>Presentación y edición del vídeo del tema 2, «El voluntariado juvenil en la cooperación internacional».</li>
           </ul>
         </div>
       </div>
