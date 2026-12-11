@@ -101,6 +101,14 @@ background:radial-gradient(ellipse at 50% 35%,#3a332d 0%,#221d1a 55%,#161113 100
 .idea blockquote{margin:24px 0 0;font-family:var(--serif);font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.01em}
 .sub{font-size:clamp(28px,3vw,38px);margin-top:clamp(56px,7vw,96px)}
 .cols.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px}
+.gallery2{display:flex;flex-direction:column;gap:20px;margin-top:28px}
+.grow{display:flex;gap:16px;align-items:flex-start}
+.grow figure{margin:0;flex:var(--r) 1 0;min-width:0}
+.grow .ph{position:relative;aspect-ratio:var(--r);border-radius:14px;overflow:hidden;background:transparent}
+.grow .ph img,.grow .ph iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.grow .ph img{object-fit:cover}
+.grow figcaption{font-size:14px;margin-top:8px}
+.g-productos .ph{background:#F5F0FA}
 .gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(120px,13vw,170px);gap:16px;margin-top:28px}
 .gallery figure{margin:0;display:flex;flex-direction:column;min-height:0}
 .gallery .ph{flex:1;min-height:0;border-radius:14px;overflow:hidden;background:var(--ink);display:grid;place-items:center;text-align:center;padding:12px;color:#fff;font-size:14px}
@@ -204,7 +212,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
 @media(max-width:900px){.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes,.ig-posts{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.redes-links{justify-content:flex-start}nav .btn{display:none}.mast{white-space:normal}}
+@media(max-width:600px){.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}.mast{white-space:normal}}
 </style>
 </head>
 <body>
@@ -353,15 +361,23 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
     </div>
 
     <h3 class="sub reveal">Lo que diseñé</h3>
-    <div class="gallery reveal">
-      <figure class="g-logo"><div class="ph"><img src="img/aura-logo.jpg" alt="Logo de Aura-SPF: letras infladas en lila y verde lima sobre fondo naranja" loading="lazy"></div><figcaption>Logo</figcaption></figure>
-      <figure class="g-perfiles"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view?embed" title="Perfiles de TikTok e Instagram de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Perfiles de TikTok e Instagram · <a href="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-productos"><div class="ph"><img src="img/aura-productos.jpg" alt="Línea de productos de Aura-SPF: sticks recargables, tubo de protector facial con su caja y bruma solar" loading="lazy"></div><figcaption>Productos y packaging: Farmea Aura (protector sérum que hidrata), Recarga Aura (stick para reaplicar) y Fija Aura (bruma que fija el maquillaje).</figcaption></figure>
-      <figure class="g-video"><div class="ph embed"><iframe src="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/preview" title="Vídeo de TikTok de Aura-SPF" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Vídeo de TikTok · <a href="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/view" target="_blank" rel="noopener">Abrir en Drive ↗</a></figcaption></figure>
-      <figure class="g-humor"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view?embed" title="Post de humor de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Post de humor · <a href="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-carrusel"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view?embed" title="Carrusel de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Carrusel · <a href="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-bus"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view?embed" title="Cartel y lona para bus de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Cartel y lona para bus · <a href="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-web"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view?embed" title="Web de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Web · <a href="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+    <div class="gallery2 reveal">
+      <div class="grow">
+        <figure class="g-logo" style="--r:1.7778"><div class="ph"><img src="img/aura-logo.jpg" alt="Logo de Aura-SPF: letras infladas en lila y verde lima sobre fondo naranja" loading="lazy"></div><figcaption>Logo</figcaption></figure>
+        <figure class="g-perfiles" style="--r:0.8000"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view?embed" title="Perfiles de TikTok e Instagram de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Perfiles de TikTok e Instagram · <a href="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      </div>
+      <div class="grow">
+        <figure class="g-productos" style="--r:1.7778"><div class="ph"><img src="img/aura-productos.jpg" alt="Línea de productos de Aura-SPF: sticks recargables, tubo de protector facial con su caja y bruma solar" loading="lazy"></div><figcaption>Productos y packaging: Farmea Aura (protector sérum que hidrata), Recarga Aura (stick para reaplicar) y Fija Aura (bruma que fija el maquillaje).</figcaption></figure>
+        <figure class="g-video" style="--r:0.5625"><div class="ph embed"><iframe src="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/preview" title="Vídeo de TikTok de Aura-SPF" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Vídeo de TikTok · <a href="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/view" target="_blank" rel="noopener">Abrir en Drive ↗</a></figcaption></figure>
+      </div>
+      <div class="grow">
+        <figure class="g-humor" style="--r:0.7500"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view?embed" title="Post de humor de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Post de humor · <a href="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+        <figure class="g-carrusel" style="--r:0.7500"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view?embed" title="Carrusel de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Carrusel · <a href="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+        <figure class="g-web" style="--r:0.3692"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view?embed" title="Web de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Web · <a href="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      </div>
+      <div class="grow">
+        <figure class="g-bus" style="--r:1.7778"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view?embed" title="Cartel y lona para bus de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Cartel y lona para bus · <a href="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      </div>
     </div>
     <p class="note">Proyecto académico con una marca ficticia.</p>
     <ul class="tags reveal"><li>Estrategia de social media</li><li>Branding</li><li>Contenido para TikTok e Instagram</li><li>Marketing de influencers</li><li>KPIs</li><li>Canva</li></ul>
