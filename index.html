@@ -170,6 +170,14 @@ nav .btn{min-height:44px;padding:0 22px;font-size:13px;background:var(--ink);col
 .reel figcaption{font-size:14px;margin-top:8px}
 .story.strat{margin-top:28px}
 .strat .when{display:inline-block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.motto{margin:16px 0 0;font-family:var(--script);font-size:clamp(28px,3vw,42px);line-height:1.2;max-width:32ch}
+.motto span{display:block;font-family:var(--sans);font-size:14px;color:var(--muted);margin-top:10px}
+.phases{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.phases li{position:relative;padding:28px 16px 0 0;border-top:3px solid var(--ink)}
+.phases li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--white);border:3px solid var(--ink)}
+.phases li.now::before{background:var(--ink)}
+.phases span{display:block;font-size:13px;font-weight:700;color:var(--muted)}
+.phases b{display:block;font-size:17px;font-weight:800;margin-top:4px}
 .doing{margin-top:clamp(40px,5vw,64px);background:var(--gray);border-radius:22px;padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow)}
 .doing h3{font-size:18px;font-weight:900;text-transform:uppercase;margin-bottom:16px}
 .doing ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px}
@@ -239,7 +247,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
 @media(max-width:900px){.skills-in{grid-template-columns:minmax(0,1fr)}.how-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes,.ig-posts{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
+@media(max-width:600px){.phases{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
 </style>
 </head>
 <body>
@@ -341,18 +349,19 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
     </div>
 
     <h3 class="sub reveal">La estrategia</h3>
-    <div class="story strat reveal">
-      <div>
-        <span class="when">Septiembre – noviembre 2026</span>
-        <h3>Primera estrategia</h3>
-        <p>Tras el brief y la auditoría de sus redes, diseñé una estrategia de contenidos de tres meses para posicionar a Ian como asesor de referencia para propietarios que desean vender en Valencia y generar la confianza necesaria para captar clientes a través de las redes.</p>
-      </div>
-      <div>
-        <span class="when">Diciembre 2026 – febrero 2027 · En curso</span>
-        <h3>Estrategia actual</h3>
-        <p>A partir de lo aprendido, la nueva estrategia se divide en dos fases: en diciembre, ganar visibilidad y seguidores en Instagram y Facebook; en enero y febrero, captar contactos de propietarios y compradores de la zona.</p>
-      </div>
+    <blockquote class="motto reveal">«Cada vivienda necesita una estrategia, no una simple publicación».<span>Filosofía de la marca, presente en su biografía</span></blockquote>
+    <div class="cols four reveal">
+      <div><h3>Objetivo</h3><p>Posicionar a Ian como el asesor de referencia en los Poblados Marítimos y convertir las redes en un canal de captación de propietarios.</p></div>
+      <div><h3>Público</h3><p>Propietarios de 45 a 65 años que se plantean vender su vivienda y buscan a alguien de confianza.</p></div>
+      <div><h3>Canales</h3><p>Instagram y Facebook, con llamadas a la acción hacia mensaje directo y WhatsApp.</p></div>
+      <div><h3>Contenido</h3><p>Educativo, de autoridad local, de confianza y de venta. Dos publicaciones por semana: un reel y un carrusel o imagen, apoyados con Meta Ads.</p></div>
     </div>
+    <ol class="phases reveal">
+      <li><span>Julio – agosto</span><b>Brief y auditoría</b></li>
+      <li><span>Septiembre – noviembre</span><b>Generar confianza</b></li>
+      <li class="now"><span>Diciembre · En curso</span><b>Visibilidad y seguidores</b></li>
+      <li><span>Enero – febrero</span><b>Captación de clientes</b></li>
+    </ol>
 
     <h3 class="sub reveal">Antes y después</h3>
     <div class="ba reveal">
