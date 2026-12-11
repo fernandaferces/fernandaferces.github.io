@@ -212,6 +212,9 @@ nav .btn{min-height:44px;padding:0 22px;font-size:13px;background:var(--ink);col
 .proj-body h4{font-size:15px;font-weight:900;text-transform:uppercase;letter-spacing:.01em;margin:0 0 6px}
 .proj-body p{font-size:16px;margin:0 0 20px}
 .did{margin:0;padding-left:18px;font-size:16px}.did li{margin-bottom:6px}
+.did2{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.did2 li{margin:0;background:var(--white);border-radius:14px;padding:12px 16px;font-size:15px}
+.did2 li b{display:block;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
 .proj-stats{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
 .proj-stats div{background:var(--gray);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
 .proj-stats b{display:block;font-size:clamp(34px,3.6vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1}
@@ -247,7 +250,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
 @media(max-width:900px){.skills-in{grid-template-columns:minmax(0,1fr)}.how-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes,.ig-posts{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.phases{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
+@media(max-width:600px){.did2{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.proj-imgs figure:first-child{grid-row:auto}.proj-imgs figure:first-child .ph{aspect-ratio:4/3;min-height:0}.how-grid{grid-template-columns:minmax(0,1fr)}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grow{flex-direction:column}.grow figure{width:100%}.grow .g-web{width:62%;align-self:center}.redes-links{justify-content:flex-start}nav .btn{display:none}}
 </style>
 </head>
 <body>
@@ -491,15 +494,15 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <div class="proj-body">
         <div>
           <h4>De qué trataba</h4>
-          <p>Proyecto de educación para la ciudadanía global en el barrio de Orriols (Valencia), dirigido a personas mayores, mujeres y menores. A través de talleres sobre derechos humanos y desigualdades entre el Norte y el Sur global, cada grupo creó su propio contenido sonoro. Financiado por el Ayuntamiento de València.</p>
-          <h4>Mi papel en comunicación</h4>
-          <p>Me encargué de la comunicación del proyecto y de facilitar los talleres de comunicación transformadora y creación de pódcast.</p>
+          <p>Educación para la ciudadanía global en el barrio de Orriols (Valencia), con personas mayores, mujeres y menores, a través de talleres de derechos humanos y creación de pódcast.</p>
+          <h4>Mi papel</h4>
+          <p>Comunicación del proyecto y facilitación de talleres.</p>
           <h4>Qué hice</h4>
-          <ul class="did">
-            <li>Diseñé y facilité los talleres de comunicación y creación de pódcast con los tres grupos.</li>
-            <li>Coordiné la producción y la publicación de los 6 episodios del pódcast comunitario y diseñé sus portadas en Canva.</li>
-            <li>Planifiqué y coordiné la campaña en redes sociales junto a un compañero, y diseñé parte de las piezas.</li>
-            <li>Dirigí y gestioné la elaboración del fanzine que recoge el proceso y los aprendizajes.</li>
+          <ul class="did did2">
+            <li><b>Talleres</b>Diseño y facilitación de talleres de comunicación y pódcast con tres grupos.</li>
+            <li><b>Pódcast</b>Coordinación de 6 episodios y diseño de sus portadas en Canva.</li>
+            <li><b>Redes sociales</b>Planificación y coordinación de la campaña, con diseño de parte de las piezas.</li>
+            <li><b>Fanzine</b>Dirección y gestión de su elaboración.</li>
           </ul>
         </div>
         <div class="proj-stats">
@@ -528,15 +531,15 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <div class="proj-body">
         <div>
           <h4>De qué trataba</h4>
-          <p>Proyecto educativo en centros de la provincia de Valencia para fomentar el pensamiento crítico de niños, niñas y adolescentes a través de la comunicación transformadora. El alumnado creó episodios de pódcast que conectan realidades locales y globales desde los derechos humanos. Financiado por la Diputación de Valencia.</p>
-          <h4>Mi papel en comunicación</h4>
-          <p>Fui la responsable del proyecto: lo coordiné de principio a fin e impartí los talleres con el alumnado.</p>
+          <p>Talleres en centros educativos de la provincia de Valencia para que niños, niñas y adolescentes crearan pódcast sobre derechos humanos y realidades locales y globales.</p>
+          <h4>Mi papel</h4>
+          <p>Responsable del proyecto.</p>
           <h4>Qué hice</h4>
-          <ul class="did">
-            <li>Coordiné el proyecto de principio a fin como responsable.</li>
-            <li>Impartí talleres de comunicación asertiva y de creación de pódcast.</li>
-            <li>Escribí los guiones y grabé los episodios junto a los grupos de niños, niñas y adolescentes.</li>
-            <li>Diseñé las portadas de cada episodio.</li>
+          <ul class="did did2">
+            <li><b>Coordinación</b>Gestión del proyecto de principio a fin.</li>
+            <li><b>Talleres</b>Comunicación asertiva y creación de pódcast.</li>
+            <li><b>Pódcast</b>Guiones y grabación de los episodios con el alumnado.</li>
+            <li><b>Diseño</b>Portadas de cada episodio.</li>
           </ul>
         </div>
         <div class="proj-stats">
