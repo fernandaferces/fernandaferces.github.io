@@ -168,6 +168,13 @@ nav .btn{min-height:44px;padding:0 22px;font-size:13px;background:var(--ink);col
 .reel-frame{position:relative;aspect-ratio:9/16;max-height:746px;border-radius:22px;box-shadow:var(--shadow);overflow:hidden;background:#161113}
 .reel-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .reel figcaption{font-size:14px;margin-top:8px}
+.story.strat{margin-top:28px}
+.strat .when{display:inline-block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.doing{margin-top:clamp(40px,5vw,64px);background:var(--gray);border-radius:22px;padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow)}
+.doing h3{font-size:18px;font-weight:900;text-transform:uppercase;margin-bottom:16px}
+.doing ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px}
+.doing li{position:relative;padding-left:22px;font-size:16px;font-weight:500}
+.doing li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--ink)}
 .paz{background:var(--white);color:var(--ink)}
 .timeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px}
 .step{background:var(--gray);border-radius:22px;padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow)}
@@ -333,11 +340,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       </div>
     </div>
 
-    <h3 class="sub reveal">El proceso</h3>
-    <div class="cols reveal">
-      <div><h3>Julio – agosto</h3><p>Reuniones iniciales, elaboración del brief y auditoría de sus redes.</p></div>
-      <div><h3>Septiembre – noviembre</h3><p>Primera estrategia de contenidos, orientada a posicionar a Ian como asesor de referencia para propietarios que desean vender en Valencia y a generar la confianza necesaria para captar clientes a través de las redes.</p></div>
-      <div><h3>Diciembre – febrero</h3><p>Segunda estrategia, en dos fases: en diciembre, ganar visibilidad y seguidores; en enero y febrero, captar contactos de propietarios y compradores de la zona.</p></div>
+    <h3 class="sub reveal">La estrategia</h3>
+    <div class="story strat reveal">
+      <div>
+        <span class="when">Septiembre – noviembre 2026</span>
+        <h3>Primera estrategia</h3>
+        <p>Tras el brief y la auditoría de sus redes, diseñé una estrategia de contenidos de tres meses para posicionar a Ian como asesor de referencia para propietarios que desean vender en Valencia y generar la confianza necesaria para captar clientes a través de las redes.</p>
+      </div>
+      <div>
+        <span class="when">Diciembre 2026 – febrero 2027 · En curso</span>
+        <h3>Estrategia actual</h3>
+        <p>A partir de lo aprendido, la nueva estrategia se divide en dos fases: en diciembre, ganar visibilidad y seguidores en Instagram y Facebook; en enero y febrero, captar contactos de propietarios y compradores de la zona.</p>
+      </div>
     </div>
 
     <h3 class="sub reveal">Antes y después</h3>
@@ -371,7 +385,10 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       </div>
       <figure class="reel"><div class="reel-frame"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1158167150438812&amp;show_text=false&amp;width=420" title="Reel viral de Ian Raffernau en Facebook: ¿Por qué la Malvarrosa se llama así?" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen" allowfullscreen loading="lazy" scrolling="no"></iframe></div><figcaption>Reel viral de diciembre · <a href="https://www.instagram.com/p/Dgcsg9VIb8N/" target="_blank" rel="noopener">Instagram ↗</a> · <a href="https://www.facebook.com/reel/1158167150438812" target="_blank" rel="noopener">Facebook ↗</a></figcaption></figure>
     </div>
-    <ul class="tags reveal"><li>Auditoría y brief</li><li>Estrategia de contenidos</li><li>Branding</li><li>Gestión de Instagram y Facebook</li><li>Meta Ads</li><li>Informes de resultados</li><li>Canva</li></ul>
+    <div class="doing reveal">
+      <h3>Qué hago en este proyecto</h3>
+      <ul><li>Auditoría y brief</li><li>Estrategia de contenidos</li><li>Branding</li><li>Gestión de Instagram y Facebook</li><li>Meta Ads</li><li>Informes de resultados</li><li>Canva</li></ul>
+    </div>
   </div>
 </section>
 
@@ -429,7 +446,10 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       </div>
     </div>
     <p class="note">Proyecto académico con una marca ficticia.</p>
-    <ul class="tags reveal"><li>Estrategia de social media</li><li>Branding</li><li>Contenido para TikTok e Instagram</li><li>Marketing de influencers</li><li>KPIs</li><li>Canva</li></ul>
+    <div class="doing reveal">
+      <h3>Qué hice en este proyecto</h3>
+      <ul><li>Estrategia de social media</li><li>Branding</li><li>Contenido para TikTok e Instagram</li><li>Marketing de influencers</li><li>KPIs</li><li>Canva</li></ul>
+    </div>
   </div>
 </section>
 
