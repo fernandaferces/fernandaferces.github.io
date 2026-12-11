@@ -155,9 +155,14 @@ background:radial-gradient(ellipse at 50% 35%,#3a332d 0%,#221d1a 55%,#161113 100
 .pod h3{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em}
 
 .redes{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3vw,36px);border-radius:14px;background:var(--white)}
-.redes h3{margin-bottom:12px}.redes p{font-size:16px;margin:0}
+.redes h3{margin-bottom:4px}.redes p{font-size:15px;margin:0 0 14px;color:var(--muted)}
 .redes-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
 .redes-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-size:15px;font-weight:500}
+.ig-posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
+.ig-posts figure{margin:0}
+.ig-post{position:relative;height:620px;border-radius:14px;overflow:hidden;background:var(--white)}
+.ig-post iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ig-posts figcaption{font-size:14px;margin-top:8px}
 .proj{border-top:1px solid var(--ink);padding-top:28px;margin-top:28px}
 .proj-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 .proj-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.01em;max-width:24ch}
@@ -195,7 +200,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
-@media(max-width:900px){.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes,.ig-posts{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.redes-links{justify-content:flex-start}nav .btn{display:none}.mast{white-space:normal}}
 </style>
 </head>
@@ -371,14 +376,24 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
     </div>
     <div class="redes reveal">
       <div>
-        <h3>Gestión de redes sociales</h3>
-        <p>Como responsable de comunicación (octubre 2025 – marzo 2026), coordiné las redes sociales de la organización junto a un compañero: planificación de contenidos, organización del trabajo, revisión de publicaciones y diseño de piezas.</p>
+        <h3>Responsable de Comunicación</h3>
+        <p>Octubre 2025 – marzo 2026</p>
+        <ul class="did">
+          <li>Diseñé e implementé estrategias de comunicación institucional y de proyectos.</li>
+          <li>Coordiné la comunicación digital y la creación de contenidos, junto a un compañero.</li>
+          <li>Desarrollé campañas para redes sociales y plataformas digitales.</li>
+        </ul>
       </div>
       <div class="redes-links">
         <a href="https://www.instagram.com/pazydesarrollo/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://www.facebook.com/share/1aayhPpXm4/" target="_blank" rel="noopener">Facebook ↗</a>
         <a href="https://x.com/pazydesarrollo" target="_blank" rel="noopener">X ↗</a>
       </div>
+    </div>
+    <div class="ig-posts reveal">
+        <figure><div class="ig-post"><iframe src="https://www.instagram.com/p/DPTKQzFgpKD/embed/" title="Carrusel de Instagram sobre El poder de la voz" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div><figcaption>Carrusel · Campaña de El poder de la voz · <a href="https://www.instagram.com/p/DPTKQzFgpKD/" target="_blank" rel="noopener">Ver ↗</a></figcaption></figure>
+        <figure><div class="ig-post"><iframe src="https://www.instagram.com/p/DPi4DVMDSj5/embed/" title="Publicación de Instagram sobre la invitación al Teatro Real" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div><figcaption>Comunicación institucional · Paz y Desarrollo en el Teatro Real (Madrid) · <a href="https://www.instagram.com/p/DPi4DVMDSj5/" target="_blank" rel="noopener">Ver ↗</a></figcaption></figure>
+        <figure><div class="ig-post"><iframe src="https://www.instagram.com/reel/DRC11c7DYlF/embed/" title="Reel de Instagram grabado y editado por Fernanda" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div><figcaption>Reel · Grabación y edición propias · <a href="https://www.instagram.com/reel/DRC11c7DYlF/" target="_blank" rel="noopener">Ver ↗</a></figcaption></figure>
     </div>
 
     <h3 class="sub reveal">Proyectos destacados</h3>
