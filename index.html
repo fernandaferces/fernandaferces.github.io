@@ -154,6 +154,10 @@ background:radial-gradient(ellipse at 50% 35%,#3a332d 0%,#221d1a 55%,#161113 100
 .pod .k{font-size:13px;opacity:.75}
 .pod h3{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em}
 
+.redes{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3vw,36px);border-radius:14px;background:var(--white)}
+.redes h3{margin-bottom:12px}.redes p{font-size:16px;margin:0}
+.redes-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.redes-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-size:15px;font-weight:500}
 .proj{border-top:1px solid var(--ink);padding-top:28px;margin-top:28px}
 .proj-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 .proj-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.01em;max-width:24ch}
@@ -191,8 +195,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
 
-@media(max-width:900px){.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){nav .btn{display:none}.mast{white-space:normal}}
+@media(max-width:900px){.menu{display:none}.cards,.cols,.cols.four,.stats,.pods,.story,.ba,.results,.proj-body,.proj-imgs,.redes{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gallery figure{grid-column:span 1!important;grid-row:span 2!important}.gallery .g-logo,.gallery .g-web,.gallery .g-bus,.gallery .g-productos{grid-column:span 2!important}.gallery .g-bus,.gallery .g-productos,.gallery .g-logo{grid-row:span 1!important}.gallery .g-video{grid-row:span 3!important}.ig figure{grid-row:span 3!important}.gallery .i-car1,.gallery .i-car2{grid-column:span 2!important;grid-row:span 2!important}.card{min-height:320px}.timeline{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.redes-links{justify-content:flex-start}nav .btn{display:none}.mast{white-space:normal}}
 </style>
 </head>
 <body>
@@ -365,6 +369,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <div class="step"><span class="yr">2023 – 2025</span><h3>Técnica de Educación para la Transformación Social</h3><p>Coordiné proyectos, facilité talleres y creé contenidos educativos y de comunicación.</p></div>
       <div class="step"><span class="yr">2025 – 2026</span><h3>Responsable de Comunicación</h3><p>Dirigí las redes sociales y las campañas de comunicación de varios proyectos.</p></div>
     </div>
+    <div class="redes reveal">
+      <div>
+        <h3>Gestión de redes sociales</h3>
+        <p>Como responsable de comunicación (octubre 2025 – marzo 2026), coordiné las redes sociales de la organización junto a un compañero: planificación de contenidos, organización del trabajo, revisión de publicaciones y diseño de piezas.</p>
+      </div>
+      <div class="redes-links">
+        <a href="https://www.instagram.com/pazydesarrollo/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/share/1aayhPpXm4/" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://x.com/pazydesarrollo" target="_blank" rel="noopener">X ↗</a>
+      </div>
+    </div>
+
     <h3 class="sub reveal">Proyectos destacados</h3>
 
     <article class="proj reveal" id="reporterismo">
