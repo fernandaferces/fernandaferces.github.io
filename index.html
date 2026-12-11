@@ -82,7 +82,7 @@ background:radial-gradient(ellipse at 50% 35%,#3a332d 0%,#221d1a 55%,#161113 100
 .c3{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.45)}
 
 /* Casos */
-.case-top{display:flex;justify-content:space-between;gap:16px;font-size:14px;letter-spacing:.03em;margin-bottom:12px;flex-wrap:wrap}
+.case-top{display:flex;justify-content:space-between;gap:16px;font-size:clamp(16px,1.5vw,19px);font-weight:600;letter-spacing:-.01em;margin-bottom:16px;flex-wrap:wrap}
 .mast{font-family:var(--serif);font-weight:400;font-size:clamp(64px,15vw,210px);line-height:.85;letter-spacing:-.03em;margin:0 0 clamp(32px,5vw,64px);white-space:nowrap}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:48px}
 .cols div{border-top:1px solid currentColor;padding-top:18px}
@@ -142,7 +142,8 @@ background:radial-gradient(ellipse at 50% 35%,#3a332d 0%,#221d1a 55%,#161113 100
 .reel-frame{position:relative;aspect-ratio:9/16;max-height:746px;border-radius:14px;overflow:hidden;background:#161113}
 .reel-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .reel figcaption{font-size:14px;margin-top:8px}
-.paz{background:var(--white);color:var(--ink)}
+.paz{background:var(--beige);color:var(--ink)}
+.paz .proj-stats div,.paz .proj-imgs .ph{background:var(--white)}
 .timeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px}
 .step{border-radius:14px;padding:28px;border:1px solid var(--ink)}
 .step .yr{font-family:var(--serif);font-size:36px;line-height:1}
@@ -233,65 +234,16 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
       <p>El lanzamiento de una marca, la gestión de una marca personal y tres años de comunicación en el tercer sector.</p>
     </div>
     <div class="cards">
-      <a class="card c1 reveal" href="#aura"><span class="k">Estrategia · Branding · Contenido</span><h3>Aura-SPF</h3><span class="go">Ver proyecto <span>→</span></span></a>
-      <a class="card c2 reveal" href="#ian"><span class="k">Social media · Meta Ads · Informes</span><h3>Ian Raffernau</h3><span class="go">Ver proyecto <span>→</span></span></a>
+      <a class="card c1 reveal" href="#ian"><span class="k">Social media · Meta Ads · Informes</span><h3>Ian Raffernau</h3><span class="go">Ver proyecto <span>→</span></span></a>
+      <a class="card c2 reveal" href="#aura"><span class="k">Estrategia · Branding · Contenido</span><h3>Aura-SPF</h3><span class="go">Ver proyecto <span>→</span></span></a>
       <a class="card c3 reveal" href="#paz"><span class="k">Comunicación · Campañas · Podcasts</span><h3>Paz y Desarrollo</h3><span class="go">Ver proyecto <span>→</span></span></a>
     </div>
   </div>
 </section>
 
-<section class="band aura" id="aura">
-  <div class="wrap">
-    <div class="case-top"><span>Caso 1 · Trabajo Fin de Máster, 2026</span><span>Protector solar facial · Generación Z</span></div>
-    <h2 class="mast reveal">Aura-SPF</h2>
-    <p class="lead reveal">Plan estratégico de social media para el lanzamiento de una marca de protección solar facial dirigida a la Generación Z en España.</p>
-
-    <div class="story">
-      <div class="reveal">
-        <h3>El problema</h3>
-        <p class="big-stat">75 %</p>
-        <p>de los jóvenes españoles no utiliza protector solar a diario. Conocen su importancia, pero la textura, el precio y la desconfianza hacia los ingredientes frenan su uso.</p>
-      </div>
-      <div class="reveal">
-        <h3>El reto</h3>
-        <p>El objetivo no era insistir en la importancia de protegerse, sino convertir el protector en un gesto diario y apetecible. Para ello, desarrollé una marca desde cero y su plan de redes sociales para el primer año.</p>
-      </div>
-    </div>
-
-    <div class="idea reveal">
-      <h3>La idea</h3>
-      <p>En el mercado español, ninguna marca aborda el protector diario desde el humor. Aura-SPF lo hace con un tono honesto y una estética de maximalismo dopamínico Y2K, basada en el color, la energía positiva y las referencias a los años 2000, en contraste con el minimalismo habitual del sector.</p>
-      <p>El concepto parte del «aura», una expresión propia de la Generación Z, pero la marca está planteada para evolucionar con nuevas campañas y productos sin depender de una tendencia.</p>
-      <blockquote>«Protege tu piel, sube tu aura».</blockquote>
-    </div>
-
-    <h3 class="sub reveal">La estrategia</h3>
-    <div class="cols four reveal">
-      <div><h3>Canales</h3><p>TikTok y TikTok Shop como escaparate y canal de venta; Instagram para construir confianza.</p></div>
-      <div><h3>Estacionalidad</h3><p>Cuatro campañas, una por temporada, para extender el uso del protector más allá del verano.</p></div>
-      <div><h3>Influencers</h3><p>Creadores afines al público objetivo y una dermatóloga que aporta credibilidad.</p></div>
-      <div><h3>Medición</h3><p>Objetivos y KPIs en cascada, desde el negocio hasta las redes sociales.</p></div>
-    </div>
-
-    <h3 class="sub reveal">Lo que diseñé</h3>
-    <div class="gallery reveal">
-      <figure class="g-logo"><div class="ph"><img src="img/aura-logo.jpg" alt="Logo de Aura-SPF: letras infladas en lila y verde lima sobre fondo naranja" loading="lazy"></div><figcaption>Logo</figcaption></figure>
-      <figure class="g-perfiles"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view?embed" title="Perfiles de TikTok e Instagram de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Perfiles de TikTok e Instagram · <a href="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-productos"><div class="ph"><img src="img/aura-productos.jpg" alt="Línea de productos de Aura-SPF: sticks recargables, tubo de protector facial con su caja y bruma solar" loading="lazy"></div><figcaption>Productos y packaging: Farmea Aura (protector sérum que hidrata), Recarga Aura (stick para reaplicar) y Fija Aura (bruma que fija el maquillaje).</figcaption></figure>
-      <figure class="g-video"><div class="ph embed"><iframe src="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/preview" title="Vídeo de TikTok de Aura-SPF" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Vídeo de TikTok · <a href="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/view" target="_blank" rel="noopener">Abrir en Drive ↗</a></figcaption></figure>
-      <figure class="g-humor"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view?embed" title="Post de humor de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Post de humor · <a href="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-carrusel"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view?embed" title="Carrusel de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Carrusel · <a href="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-bus"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view?embed" title="Cartel y lona para bus de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Cartel y lona para bus · <a href="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-      <figure class="g-web"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view?embed" title="Web de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Web · <a href="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
-    </div>
-    <p class="note">Proyecto académico con una marca ficticia.</p>
-    <ul class="tags reveal"><li>Estrategia de social media</li><li>Branding</li><li>Contenido para TikTok e Instagram</li><li>Marketing de influencers</li><li>KPIs</li><li>Canva</li></ul>
-  </div>
-</section>
-
 <section class="band ian" id="ian">
   <div class="wrap">
-    <div class="case-top"><span>Caso 2 · Julio 2026 – actualidad</span><span>Asesor inmobiliario · Malvarrosa, Valencia</span></div>
+    <div class="case-top"><span>Caso 1 · Julio 2026 – actualidad</span><span>Asesor inmobiliario · Malvarrosa, Valencia</span></div>
     <h2 class="mast reveal">Ian Raffernau</h2>
     <p class="lead reveal">Gestión integral de las redes sociales de un asesor inmobiliario en Valencia, de las que soy la única responsable.</p>
 
@@ -348,9 +300,58 @@ footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:14px;padding:
   </div>
 </section>
 
+<section class="band aura" id="aura">
+  <div class="wrap">
+    <div class="case-top"><span>Caso 2 · Trabajo Fin de Máster, 2026</span><span>Protector solar facial · Generación Z</span></div>
+    <h2 class="mast reveal">Aura-SPF</h2>
+    <p class="lead reveal">Plan estratégico de social media para el lanzamiento de una marca de protección solar facial dirigida a la Generación Z en España.</p>
+
+    <div class="story">
+      <div class="reveal">
+        <h3>El problema</h3>
+        <p class="big-stat">75 %</p>
+        <p>de los jóvenes españoles no utiliza protector solar a diario. Conocen su importancia, pero la textura, el precio y la desconfianza hacia los ingredientes frenan su uso.</p>
+      </div>
+      <div class="reveal">
+        <h3>El reto</h3>
+        <p>El objetivo no era insistir en la importancia de protegerse, sino convertir el protector en un gesto diario y apetecible. Para ello, desarrollé una marca desde cero y su plan de redes sociales para el primer año.</p>
+      </div>
+    </div>
+
+    <div class="idea reveal">
+      <h3>La idea</h3>
+      <p>En el mercado español, ninguna marca aborda el protector diario desde el humor. Aura-SPF lo hace con un tono honesto y una estética de maximalismo dopamínico Y2K, basada en el color, la energía positiva y las referencias a los años 2000, en contraste con el minimalismo habitual del sector.</p>
+      <p>El concepto parte del «aura», una expresión propia de la Generación Z, pero la marca está planteada para evolucionar con nuevas campañas y productos sin depender de una tendencia.</p>
+      <blockquote>«Protege tu piel, sube tu aura».</blockquote>
+    </div>
+
+    <h3 class="sub reveal">La estrategia</h3>
+    <div class="cols four reveal">
+      <div><h3>Canales</h3><p>TikTok y TikTok Shop como escaparate y canal de venta; Instagram para construir confianza.</p></div>
+      <div><h3>Estacionalidad</h3><p>Cuatro campañas, una por temporada, para extender el uso del protector más allá del verano.</p></div>
+      <div><h3>Influencers</h3><p>Creadores afines al público objetivo y una dermatóloga que aporta credibilidad.</p></div>
+      <div><h3>Medición</h3><p>Objetivos y KPIs en cascada, desde el negocio hasta las redes sociales.</p></div>
+    </div>
+
+    <h3 class="sub reveal">Lo que diseñé</h3>
+    <div class="gallery reveal">
+      <figure class="g-logo"><div class="ph"><img src="img/aura-logo.jpg" alt="Logo de Aura-SPF: letras infladas en lila y verde lima sobre fondo naranja" loading="lazy"></div><figcaption>Logo</figcaption></figure>
+      <figure class="g-perfiles"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view?embed" title="Perfiles de TikTok e Instagram de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Perfiles de TikTok e Instagram · <a href="https://www.canva.com/design/DAHb7wpBgpI/xxp0GYoz6wkfsExhgskUSQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      <figure class="g-productos"><div class="ph"><img src="img/aura-productos.jpg" alt="Línea de productos de Aura-SPF: sticks recargables, tubo de protector facial con su caja y bruma solar" loading="lazy"></div><figcaption>Productos y packaging: Farmea Aura (protector sérum que hidrata), Recarga Aura (stick para reaplicar) y Fija Aura (bruma que fija el maquillaje).</figcaption></figure>
+      <figure class="g-video"><div class="ph embed"><iframe src="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/preview" title="Vídeo de TikTok de Aura-SPF" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Vídeo de TikTok · <a href="https://drive.google.com/file/d/1MFDvkX0VR_w4bLv834RkQAapF7Y1pS1-/view" target="_blank" rel="noopener">Abrir en Drive ↗</a></figcaption></figure>
+      <figure class="g-humor"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view?embed" title="Post de humor de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Post de humor · <a href="https://www.canva.com/design/DAHZDx1-C-U/-naYeVXECKF5IvC2KZAEWg/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      <figure class="g-carrusel"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view?embed" title="Carrusel de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Carrusel · <a href="https://www.canva.com/design/DAHZHGy_feQ/dNlbJGsrB3MiaEHUqrNqlA/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      <figure class="g-bus"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view?embed" title="Cartel y lona para bus de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Cartel y lona para bus · <a href="https://www.canva.com/design/DAHZDyMY9Sc/ETNHmWMXFkAitzfmMAYYUQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+      <figure class="g-web"><div class="ph embed"><iframe src="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view?embed" title="Web de Aura-SPF" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div><figcaption>Web · <a href="https://www.canva.com/design/DAHZILkD9Vo/HTReZZurnysptIr7Js4DgQ/view" target="_blank" rel="noopener">Abrir en Canva ↗</a></figcaption></figure>
+    </div>
+    <p class="note">Proyecto académico con una marca ficticia.</p>
+    <ul class="tags reveal"><li>Estrategia de social media</li><li>Branding</li><li>Contenido para TikTok e Instagram</li><li>Marketing de influencers</li><li>KPIs</li><li>Canva</li></ul>
+  </div>
+</section>
+
 <section class="band paz" id="paz">
   <div class="wrap">
-    <div class="case-top"><span>2023 – 2026</span><span>Organización de cooperación al desarrollo</span></div>
+    <div class="case-top"><span>Caso 3 · 2023 – 2026</span><span>Organización de cooperación al desarrollo</span></div>
     <h2 class="mast reveal">Paz y Desarrollo</h2>
     <p class="lead reveal">Tres años en el ámbito de la comunicación social. Comencé coordinando proyectos y talleres y asumí después la dirección de las redes sociales y de las campañas de comunicación de la organización. En total, gestioné la comunicación de más de diez proyectos.</p>
     <div class="timeline reveal">
